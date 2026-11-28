@@ -3,6 +3,12 @@ const urlInput = document.querySelector("#url");
 const submitButton = document.querySelector("#submit-button");
 const status = document.querySelector("#status");
 
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch(() => {});
+  });
+}
+
 form.addEventListener("submit", async event => {
   event.preventDefault();
 
