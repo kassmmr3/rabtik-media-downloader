@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تنزيل الفيديو والصور</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="card">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
+        </div>
+        <div class="brand-copy">
+          <span>رابطك</span>
+          <small>تطوير المهندس قاسم الموسوي</small>
+        </div>
+      </div>
+
+      <h1>تنزيل الفيديو والصور</h1>
+      <p class="subtitle">الصق رابط المنشور وسيتم تجهيز الملف للتنزيل</p>
+
+      <form id="download-form">
+        <label for="url">رابط المنشور</label>
+        <div class="input-row">
+          <input id="url" name="url" type="url" placeholder="الصق الرابط هنا..." required autocomplete="off">
+          <button id="submit-button" type="submit">تنزيل</button>
+        </div>
+      </form>
+
+      <div id="status" class="status" aria-live="polite"></div>
+
+      <div class="supported">
+        <p>المنصات المدعومة</p>
+        <div class="platforms">
+          <span>إنستغرام</span>
+          <span>تيك توك</span>
+          <span>يوتيوب</span>
+          <span>فيسبوك</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
